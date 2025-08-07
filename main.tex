@@ -1,0 +1,143 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx} % Required for inserting images
+
+\title{Como elegir una arquitectura de software}
+\author{EDWARD ALEXANDER AGUILAR FLORES}
+\date{August 2025}
+
+% Paquetes básicos
+\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amssymb}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{times}
+\geometry{a4paper,top=2.5cm,bottom=2.5cm,left=3cm,right=3cm}
+
+\pretolerance=10000
+
+\begin{document}
+
+
+% TÍTULO 
+\begin{center}
+\setlength{\baselineskip}{14pt} 
+\textbf{\uppercase{COMO ELEGIR UNA ARQUITECTURA DE SOFTWARE}} \\[0.3ex]
+\textit{E. A. Aguilar Flores} \\[0.3ex]
+7690-21-7651\textit{ Universidad Mariano Gálvez \\[0.3ex]
+Seminario de tecnologías de información} \\[0.3ex]
+eaguilarf1@miumg.edu.gt \\ 
+\end{center}
+
+
+% RESUMEN
+\section*{Resumen}
+El presente trabajo tiene como objetivo analizar y aplicar criterios para seleccionar la arquitectura más adecuada según el tipo de aplicación a desarrollar. A partir de una revisión detallada de las opciones arquitectónicas más utilizadas, se desarrolla un análisis y para establecer lineamientos prácticos que pueden servir de guía en proyectos reales. Se identifica arquitecturas existentes como monolítica, en capas, orientada a servicios, microservicios, basada en eventos y serverless, valorando su aplicabilidad según el contexto del sistema. Se elaboró un marco de referencia claro para tomar decisiones informadas sobre diseño estructural de software. Se sabe que no existe una arquitectura universal, sino que su elección debe basarse en el análisis específico de factores como el tamaño del proyecto, los recursos disponibles, el equipo de trabajo y los requisitos de escalabilidad. La reflexión realizada permite comprender de forma más profunda las implicaciones técnicas y estratégicas que conlleva esta decisión, fomentando así un criterio profesional fundamentado para futuros desarrollos.
+
+
+% PALABRAS CLAVE
+\section*{Palabras claves:} Arquitectura, Microservicios, Monolítica, Serverless, Escalabilidad, Mantenibilidad, Rendimiento, Despliegue, Modularidad, Interoperabilidad
+
+
+% DESARROLLO DEL TEMA
+\section*{Desarrollo del tema}
+La arquitectura de una aplicación es el diseño estructural que define cómo se organizan, comunican y operan los componentes internos de un sistema. Es como el plano de construcción de un software: determina cómo se divide la lógica, cómo se conectan los módulos, cómo se escalan los servicios y cómo se mantienen a lo largo del tiempo.
+
+\subsection*{¿Por qué es importante elegir la arquitectura correcta?}
+
+La elección de una arquitectura impacta directamente en los elementos que se explican a continuación pero también puede causar reestructuraciones costosas o fracasos técnicos a futuro:
+
+\textbf{}
+
+*Escalabilidad: Capacidad del sistema para manejar más usuarios o datos.
+
+*Mantenibilidad: Facilidad para hacer mejoras o correcciones.
+
+*Desempeño: Eficiencia en tiempo de respuesta y consumo de recursos.
+
+*Costos: Recursos requeridos para desarrollo, pruebas, despliegue y mantenimiento.
+
+*Tiempo de desarrollo: Qué tan rápido puede completarse el sistema.
+
+
+\subsection*{Tipos de arquitecturas comunes y usos}
+
+\textbf{Arquitectura monolítica}  
+Consiste en un solo bloque de código donde todos los componentes están integrados. Es adecuada para aplicaciones pequeñas o prototipos por su simplicidad, pero se vuelve difícil de mantener y escalar conforme crece el sistema.
+
+\textbf{}
+
+\textbf{Arquitectura en capas} Organiza el software en niveles como presentación, lógica y acceso a datos. Facilita el mantenimiento y la reutilización del código, siendo ideal para aplicaciones empresariales bien estructuradas.
+
+\textbf{}
+
+\textbf{Arquitectura orientada a servicios}  
+Divide el sistema en servicios independientes que se comunican mediante protocolos estándar. Es útil para integrar plataformas diferentes en entornos corporativos complejos.
+
+\textbf{}
+
+\textbf{Arquitectura de microservicios}  
+Fragmenta la aplicación en servicios pequeños y autónomos que se despliegan por separado. Permite escalabilidad y flexibilidad, aunque requiere una infraestructura más compleja.
+
+\textbf{}
+
+\textbf{Arquitectura basada en eventos}
+Utiliza comunicación asincrónica entre componentes a través de eventos, lo que la hace ideal para aplicaciones en tiempo real. 
+
+\textbf{}
+
+\textbf{Arquitectura serverless}  
+Ejecuta funciones bajo demanda en la nube sin gestionar servidores. Es rentable para aplicaciones con cargas variables, aunque ofrece menos control sobre la infraestructura.
+
+\subsection*{Criterios para elegir la arquitectura de una aplicación}
+
+\textbf{Tamaño y complejidad del proyecto} Proyectos pequeños o simples pueden desarrollarse fácilmente con una arquitectura monolítica. En cambio, sistemas complejos que manejan múltiples módulos o funcionalidades independientes requieren arquitecturas más estructuradas, como microservicios o en capas.
+
+\textbf{}
+
+\textbf{Experiencia del equipo de desarrollo}  
+La arquitectura seleccionada debe estar alineada con las capacidades del equipo. Si no se tiene experiencia en sistemas distribuidos o gestión de infraestructura, es preferible optar por una arquitectura más sencilla que pueda ser mantenida correctamente.
+
+\textbf{}
+
+\textbf{Escalabilidad y rendimiento esperado}  
+Si la aplicación se espera que crezca en cantidad de usuarios o datos, es fundamental adoptar una arquitectura escalable como microservicios, eventos o serverless. Si el uso será constante y predecible, una estructura más simple puede ser suficiente.
+
+\textbf{}
+
+\textbf{Frecuencia de actualizaciones y despliegues}  
+Las aplicaciones que cambian o se actualizan con frecuencia se benefician de arquitecturas que permiten desplegar módulos de forma independiente. Por el contrario, para sistemas más estables o con cambios ocasionales, una arquitectura monolítica es más práctica.
+
+\textbf{}
+
+\textbf{Recursos económicos y técnicos disponibles}  
+Algunas arquitecturas requieren mayor inversión en herramientas de automatización, monitoreo y servicios en la nube. Cuando el presupuesto es limitado, es recomendable optar por modelos más tradicionales como la arquitectura en capas o monolítica bien organizada.
+
+\textbf{}
+
+\textbf{Tipo de aplicación y dispositivos objetivo}  
+Dependiendo del tipo de aplicación como web, móvil, API, se pueden preferir diferentes arquitecturas. Por ejemplo, para backends móviles o sistemas con tráfico variable, serverless puede ser una opción eficiente. En cambio, sistemas empresariales complejos funcionan mejor con arquitecturas en capas.
+
+
+
+% OBSERVACIONES Y COMENTARIOS
+\section*{Observaciones y comentarios}
+Es común que se elijan arquitecturas por moda y no por conveniencia. La tendencia hacia microservicios ha llevado a implementaciones innecesarias y complejas.La elecciónn de una arquitectura debe ser por un análisis tecnico, no a presiones externas o la más usada.
+
+
+% CONCLUSIONES
+\section*{Conclusiones}
+Elegir la arquitectura adecuada depende del tipo y contexto de la aplicación. Si el proyecto es simple, una arquitectura monolítica puede ser suficiente; en cambio, sistemas complejos requieren estructuras escalables como microservicios. La experiencia del equipo es clave, ya que soluciones distribuidas demandan mayor conocimiento técnico. También se debe considerar si la aplicación necesita escalar, actualizarse con frecuencia o adaptarse a distintos dispositivos. Por último, el presupuesto disponible influye en la viabilidad de arquitecturas más avanzadas como serverless o en eventos, mientras que modelos más clásicos como en capas siguen siendo eficientes en muchos casos.
+
+
+
+% BIBLIOGRAFÍA
+\section*{E‑grafía}
+\begin{itemize}
+  \item Kumar, Y. (2025, 6 de agosto).Cómo elegir la arquitectura de software adecuada: una guía técnica detallada.*Medium*  https://python.plainenglish.io/choosing-the-right-software-architecture-a-detailed-technical-guide-ad362367000c
+  \item Arizbé, K. (2023, 27 de noviembre). Arquitectura de software: ¿Qué es y qué tipos hay? *Gluo*. https://www.gluo.mx/blog/arquitectura-de-software-que-es-y-que-tipos-hay
+  \item AppMaster. (2023, 18 de agosto). Cómo elegir la arquitectura de software adecuada para su proyecto. *AppMaster (blog)*. https://appmaster.io/es/blog/como-elegir-la-arquitectura-de-software
+\end{itemize}
+
+
+\end{document}
